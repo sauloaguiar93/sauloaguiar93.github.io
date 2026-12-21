@@ -20,10 +20,9 @@ const participantes = [
     { nome: "Marcia Santos" }, 
     { nome: "Yasmim Pantoja" }, 
     { nome: "Yasmim Pantoja (José Moura)" },
+    { nome: "Ilailson Rocha" },
     // { nome: "Marcos Almeida" },
     // { nome: "Jorzinaldo Correa" },
-    // { nome: "Ilailson Rocha" },
-    // { nome: "Ilailson Rocha" },
     // { nome: "Romero Santana" },
     // { nome: "Mayco Dias" },
     // { nome: "Frank Sampaio" }, 
@@ -101,7 +100,7 @@ const jogos = [
 ];
 
   function calculateTotal() {
-    const amountPerPerson = 12;
+    const amountPerPerson = 60;
     const totalCotas = participantes.reduce((s, p) => s + (p.meiaCota ? 0.5 : 1), 0);
     const totalAmount = totalCotas * amountPerPerson;
 
