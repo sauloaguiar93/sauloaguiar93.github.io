@@ -47,6 +47,7 @@ const participantes = [
     { nome: "Marcus Né" }, 
     { nome: "Leandro Pedro" }, 
     { nome: "Frank Sampaio" }, 
+    { nome: "Wesley Souza" },
     // { nome: "Marcos Almeida" },
     // { nome: "Frank Sampaio" },
     // { nome: "Romulo Rocha" },
@@ -73,7 +74,6 @@ const participantes = [
   // { nome: "Ivanildo Tavares" },
   // { nome: "Benaldo Lima" },
   // { nome: "Maia Batista" },
-  // { nome: "Wesley Souza" },
   // { nome: "João Ricardo" }, 
   // { nome: "Romulo Kleber" }, 
   ];
