@@ -40,7 +40,9 @@ const participantes = [
     { nome: "Gustavo Christino" },
     { nome: "Tentem Souza" },
     { nome: "Manoel Neto" },
-    { nome: "Manoel Neto" },
+    { nome: "Romulo Kleber" }, 
+    { nome: "Ronaldo Souza" },
+    { nome: "Ronaldo Souza" },
     { nome: "Claudia Albuquerque" }, 
     { nome: "Fabricio Pereira" }, 
     { nome: "Jorzinaldo Correa" },
@@ -75,7 +77,6 @@ const participantes = [
   // { nome: "Benaldo Lima" },
   // { nome: "Maia Batista" },
   // { nome: "João Ricardo" }, 
-  // { nome: "Romulo Kleber" }, 
   ];
 
 
